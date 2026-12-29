@@ -1,0 +1,8 @@
+  .venv312/
+__pycache__/
+.DS_Store
+*.db
+data/
+dataset-resized/
+dataset-resized.zip
+*_backup.keras
